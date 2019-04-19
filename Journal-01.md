@@ -1,5 +1,3 @@
-# Journal
-
 Database related objects and functions
 
 mongoose objects
